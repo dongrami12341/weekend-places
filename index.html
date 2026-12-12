@@ -6,8 +6,8 @@
   <meta name="theme-color" content="#c0266d">
   <meta name="description" content="멀리 안 가도, 딴 세상은 있거든요. 매번 지나친 골목, 이름만 알던 동네. 서울·부산·강릉·제주·경주에서 오늘의 목적지를 골라 보세요.">
   <title>주말 어디갈까</title>
-  <link rel="stylesheet" href="styles.css?v=lab7">
-  <script src="app.js?v=lab7" defer></script>
+  <link rel="stylesheet" href="styles.css?v=escape1">
+  <script src="app.js?v=escape1" defer></script>
 </head>
 <body>
   <header class="topbar"><a class="brand" href="./index.html"><span class="brand-mark" aria-hidden="true">✳</span> 주말 어디갈까</a><span class="top-note">가까운 곳부터, 가볍게 떠나요</span></header>
@@ -23,6 +23,10 @@
         <button id="filter-all" class="region-button" type="button" aria-pressed="true" aria-controls="places" disabled>전체</button>
         <button id="filter-indoor" class="region-button" type="button" aria-pressed="false" aria-controls="places" disabled>실내만</button>
       </div>
+      <section class="escape" aria-labelledby="escape-title">
+        <div class="escape-copy"><p class="eyebrow">계획은 없고, 주말은 아깝고.</p><h3 id="escape-title">주말 탈출 뽑기 <span aria-hidden="true">🎲</span></h3><p>결정은 버튼에게. 추억은 당신에게.<br>목적지 하나와 작은 여행 미션을 뽑아드려요.</p><div class="escape-actions"><button id="draw-anywhere" type="button" disabled>아무 데나 데려가 줘 ↗</button><button id="draw-region" class="draw-secondary" type="button" disabled>이 지역에서 뽑기</button></div><p id="draw-hint" class="draw-hint">‘실내만’을 켜면 비를 피할 장소에서만 뽑아요.</p></div>
+        <div id="escape-result" class="escape-ticket" aria-live="polite" aria-atomic="true"><span class="ticket-label">WEEKEND ESCAPE · 주말 탈출권</span><span class="ticket-dice" aria-hidden="true">✳</span><h4>이번 주말의 행선지는?</h4><p>왼쪽 버튼을 누르면<br>당신의 주말이 발권됩니다.</p><span class="ticket-stamp">설렘 포함 · 눈치 불포함</span></div>
+      </section>
       <div class="results-heading"><h3 id="result-title">여행지를 불러오는 중</h3><p id="result-count" role="status" aria-live="polite"></p></div>
       <div id="places" class="cards" aria-labelledby="result-title"></div>
       <div id="empty" class="empty" hidden><span aria-hidden="true">☀</span><h3>제주 여행지를 준비하고 있어요</h3><p>곧 새로운 장소로 만나요.<br>그동안 다른 지역의 명소를 둘러보세요.</p></div>

@@ -1,5 +1,17 @@
 'use strict';
 const icons = {궁궐:'🏯',마을:'🏘️',전망대:'🗼',박물관:'🏛️',공원:'🌳',하천:'💧',산:'⛰️',바다:'🌊',해안:'🌊',사찰:'🏯',섬:'🏝️',누각:'🏯',고택:'🏡',호수:'💧',기념관:'🏛️'};
+function chooseEscape(places, indoorOnly, region, previous, random = Math.random) {
+  const pool = places.filter(p => (!indoorOnly || p.indoor === true) && (!region || p.region === region));
+  const fresh = pool.filter(p => p !== previous);
+  const candidates = fresh.length ? fresh : pool;
+  return candidates.length ? candidates[Math.floor(random() * candidates.length)] : null;
+}
+function escapeMission(place) {
+  if (place.indoor) return '마음에 드는 전시 하나를 고르고, 친구에게 소개할 한 문장을 만들어 보기.';
+  if (['바다', '해안', '호수', '하천', '섬'].includes(place.kind)) return '물빛을 한 단어로 이름 짓기. “파란색”은 오늘만 금지!';
+  if (['궁궐', '사찰', '고택', '누각', '마을'].includes(place.kind)) return '마음에 드는 문이나 지붕 하나를 찾아, 이곳을 배경으로 영화 제목 지어 보기.';
+  return '눈에 들어온 풍경 하나에 제목 붙이기. 오늘의 사진 한 장은 그 제목으로 저장!';
+}
 function element(tag, className, text) {
   const node = document.createElement(tag);
   if (className) node.className = className;
@@ -68,6 +80,9 @@ async function start() {
     const buttons = new Map();
     let selectedRegion = data.regions[0];
     let indoorOnly = false;
+    let lastDraw = null;
+    const drawAnywhere = document.querySelector('#draw-anywhere');
+    const drawRegion = document.querySelector('#draw-region');
     const allButton = document.querySelector('#filter-all');
     const indoorButton = document.querySelector('#filter-indoor');
     function selectRegion(region) {
@@ -110,6 +125,14 @@ async function start() {
         return card;
       });
       document.querySelector('#places').replaceChildren(...cards);
+      if (drawAnywhere && drawRegion) {
+        drawAnywhere.disabled = !data.places.some(p => !indoorOnly || p.indoor === true);
+        drawRegion.disabled = places.length === 0;
+        drawRegion.textContent = `${region === '경상북도 경주시' ? '경주' : region}에서 뽑기`;
+        document.querySelector('#draw-hint').textContent = indoorOnly
+          ? '☂ 실내 모드 ON · 비를 피할 장소 중에서 뽑아요.'
+          : '다섯 지역 어디든 OK. 같은 장소는 연속으로 뽑지 않아요.';
+      }
     }
     data.regions.forEach(region => {
       const count = data.places.filter(place => place.region === region).length;
@@ -129,6 +152,26 @@ async function start() {
       indoorOnly = true;
       selectRegion(selectedRegion);
     });
+    if (drawAnywhere && drawRegion) {
+      function draw(region) {
+        const place = chooseEscape(data.places, indoorOnly, region, lastDraw);
+        if (!place) return;
+        lastDraw = place;
+        selectRegion(place.region);
+        const result = document.querySelector('#escape-result');
+        const mission = element('div', 'escape-mission');
+        mission.append(element('strong', '', '오늘의 미션'), element('p', '', escapeMission(place)));
+        const link = element('a', 'escape-detail', '이 장소 자세히 보기 ↗');
+        link.href = place.source;
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+        result.replaceChildren(element('span', 'ticket-label', `주말 탈출권 · ${place.region}`),
+          element('span', 'ticket-dice', icons[place.kind] || '📍'), element('h4', '', place.name),
+          element('p', '', place.desc), mission, link, element('span', 'ticket-stamp', '발권 완료 · 월요일 전 귀환'));
+      }
+      drawAnywhere.addEventListener('click', () => draw(null));
+      drawRegion.addEventListener('click', () => draw(selectedRegion));
+    }
     allButton.disabled = false;
     indoorButton.disabled = false;
     selectRegion(selectedRegion);
