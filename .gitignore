@@ -1,0 +1,18 @@
+# Local secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+
+# Local dependencies and temporary files
+node_modules/
+.venv/
+__pycache__/
+*.log
+.DS_Store
+Thumbs.db
