@@ -3,7 +3,8 @@
     "서울",
     "부산",
     "강릉",
-    "제주"
+    "제주",
+    "경상북도 경주시"
   ],
   "places": [
     {
@@ -215,6 +216,76 @@
       "desc": "일출과 길게 펼쳐진 모래사장의 해변",
       "kind": "바다",
       "source": "https://gfc.filmkorea.or.kr/location/location_view.jsp?id=295433&page=255"
+    },
+    {
+      "region": "경상북도 경주시",
+      "name": "불국사",
+      "desc": "신라 불교문화와 석탑을 만나는 사찰",
+      "kind": "사찰",
+      "source": "https://search.gyeongju.go.kr/tour/page.do?mnu_uid=4729"
+    },
+    {
+      "region": "경상북도 경주시",
+      "name": "석굴암",
+      "desc": "신라 석조 예술을 품은 석굴 사원",
+      "kind": "사찰",
+      "source": "https://search.gyeongju.go.kr/tour/page.do?mnu_uid=4729"
+    },
+    {
+      "region": "경상북도 경주시",
+      "name": "첨성대",
+      "desc": "신라의 천문 관측을 보여 주는 유적",
+      "kind": "유적",
+      "source": "https://search.gyeongju.go.kr/tour/page.do?mnu_uid=4729"
+    },
+    {
+      "region": "경상북도 경주시",
+      "name": "동궁과 월지",
+      "desc": "신라 왕실의 별궁 터와 연못",
+      "kind": "유적",
+      "source": "https://search.gyeongju.go.kr/tour/page.do?mnu_uid=4729"
+    },
+    {
+      "region": "경상북도 경주시",
+      "name": "대릉원",
+      "desc": "신라의 고분들이 모여 있는 유적",
+      "kind": "유적",
+      "source": "https://www.gyeongju.go.kr/tour/page.do?area_uid=203&cmd=2&code_uid=1012&listType=&mnu_uid=2292&sortKwd=name&srchKwd="
+    },
+    {
+      "region": "경상북도 경주시",
+      "name": "국립경주박물관",
+      "desc": "신라의 역사와 문화유산을 만나는 곳",
+      "kind": "박물관",
+      "source": "https://www.gyeongju.go.kr/tour/page.do?mnu_uid=4722"
+    },
+    {
+      "region": "경상북도 경주시",
+      "name": "월정교",
+      "desc": "남천 위에 복원된 신라의 목조 다리",
+      "kind": "다리",
+      "source": "https://www.gyeongju.go.kr/tour/page.do?mnu_uid=4722"
+    },
+    {
+      "region": "경상북도 경주시",
+      "name": "양동마을",
+      "desc": "기와집과 초가가 어우러진 전통마을",
+      "kind": "마을",
+      "source": "https://www.gyeongju.go.kr/tour/page.do?area_uid=106&cmd=2&code_uid=1010&mnu_uid=4720"
+    },
+    {
+      "region": "경상북도 경주시",
+      "name": "문무대왕릉",
+      "desc": "동해 바다에 자리한 문무왕의 수중릉",
+      "kind": "왕릉",
+      "source": "https://www.gyeongju.go.kr/tour_bak/page.do?mnu_uid=2549"
+    },
+    {
+      "region": "경상북도 경주시",
+      "name": "보문호",
+      "desc": "호반길을 따라 풍경을 즐기는 호수",
+      "kind": "호수",
+      "source": "https://www.gyeongju.go.kr/tour_bak/page.do?mnu_uid=2557"
     }
   ]
 }
