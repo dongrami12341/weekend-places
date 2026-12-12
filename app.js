@@ -6,6 +6,54 @@ function element(tag, className, text) {
   if (text !== undefined) node.textContent = text;
   return node;
 }
+// Keep the media area stable even when a remote image is missing or fails.
+function createPlaceMedia(place) {
+  const figure = element('figure', 'place-media');
+  const frame = element('div', 'place-image-frame');
+  const fallback = element('div', 'place-image-fallback');
+  const icon = element('span', '', icons[place.kind] || '📍');
+  icon.setAttribute('aria-hidden', 'true');
+  const message = element('span', '', '사진을 준비하고 있어요');
+  fallback.append(icon, message);
+  frame.append(fallback);
+  figure.append(frame);
+  if (!place.image) return figure;
+
+  const image = element('img', 'place-image');
+  image.alt = place.imageAlt || `${place.name} 대표 사진`;
+  image.width = 800;
+  image.height = 500;
+  image.loading = 'lazy';
+  image.decoding = 'async';
+  image.referrerPolicy = 'no-referrer';
+  const caption = element('figcaption', 'image-credit');
+  if (place.imageType === 'illustration') {
+    caption.textContent = '장소 분위기를 담은 임시 그림';
+  } else if (place.imageCredit) {
+    const credit = place.imageCredit;
+    const source = element('a', '', `사진: ${credit.author}`);
+    source.href = credit.source;
+    source.target = '_blank';
+    source.rel = 'noopener noreferrer';
+    const license = element('a', '', credit.license);
+    license.href = credit.licenseUrl;
+    license.target = '_blank';
+    license.rel = 'noopener noreferrer';
+    caption.append(source, document.createTextNode(' · '), license,
+      document.createTextNode(' · 화면에 맞게 잘라 표시'));
+  }
+  image.addEventListener('load', () => { fallback.hidden = true; });
+  image.addEventListener('error', () => {
+    image.remove();
+    fallback.hidden = false;
+    message.textContent = '사진을 불러오지 못했어요';
+    caption.hidden = true;
+  }, { once: true });
+  image.src = place.image;
+  frame.append(image);
+  if (caption.childNodes.length) figure.append(caption);
+  return figure;
+}
 async function start() {
   try {
     let data;
@@ -18,20 +66,38 @@ async function start() {
     }
     if (!Array.isArray(data.regions) || !data.regions.length || !Array.isArray(data.places)) throw new Error('Invalid data');
     const buttons = new Map();
+    let selectedRegion = data.regions[0];
+    let indoorOnly = false;
+    const allButton = document.querySelector('#filter-all');
+    const indoorButton = document.querySelector('#filter-indoor');
     function selectRegion(region) {
+      selectedRegion = region;
+      allButton.setAttribute('aria-pressed', String(!indoorOnly));
+      indoorButton.setAttribute('aria-pressed', String(indoorOnly));
+      buttons.forEach((button, name) => {
+        const count = data.places.filter(place => place.region === name && (!indoorOnly || place.indoor === true)).length;
+        button.querySelector('small').textContent = indoorOnly ? String(count) : (count ? String(count) : '준비 중');
+      });
       buttons.forEach((button, name) => button.setAttribute('aria-pressed', String(name === region)));
-      const places = data.places.filter(place => place.region === region);
+      const places = data.places.filter(place => place.region === region && (!indoorOnly || place.indoor === true));
       document.querySelector('#result-title').textContent = `${region}, 이런 곳 어때요?`;
-      document.querySelector('#result-count').textContent = `${places.length}곳의 여행지`;
+      document.querySelector('#result-count').textContent = `${places.length}곳의 ${indoorOnly ? '실내 여행지' : '여행지'}`;
       document.querySelector('#empty').hidden = places.length > 0;
-      if (!places.length) document.querySelector('#empty h3').textContent = `${region} 여행지를 준비하고 있어요`;
+      if (!places.length) {
+        document.querySelector('#empty h3').textContent = indoorOnly
+          ? `${region}에 등록된 실내 여행지가 없어요`
+          : `${region} 여행지를 준비하고 있어요`;
+        document.querySelector('#empty p').textContent = indoorOnly
+          ? '전체를 선택하거나 다른 지역의 실내 장소를 둘러보세요.'
+          : '곧 새로운 장소로 만나요. 그동안 다른 지역의 명소를 둘러보세요.';
+      }
       const cards = places.map(place => {
         const card = element('article', 'card');
         const top = element('div', 'card-top');
         const icon = element('span', 'place-icon', icons[place.kind] || '📍');
         icon.setAttribute('aria-hidden', 'true');
         top.append(icon, element('span', 'badge', place.kind));
-        card.append(top, element('h4', '', place.name), element('p', '', place.desc));
+        card.append(createPlaceMedia(place), top, element('h4', '', place.name), element('p', '', place.desc));
         const url = new URL(place.source);
         if (['https:', 'http:'].includes(url.protocol)) {
           const link = element('a', 'source-link', '참고 사이트 보기');
@@ -55,7 +121,17 @@ async function start() {
       buttons.set(region, button);
       document.querySelector('#regions').append(button);
     });
-    selectRegion(data.regions[0]);
+    allButton.addEventListener('click', () => {
+      indoorOnly = false;
+      selectRegion(selectedRegion);
+    });
+    indoorButton.addEventListener('click', () => {
+      indoorOnly = true;
+      selectRegion(selectedRegion);
+    });
+    allButton.disabled = false;
+    indoorButton.disabled = false;
+    selectRegion(selectedRegion);
   } catch (error) {
     document.querySelector('#error').hidden = false;
     document.querySelector('#result-title').textContent = '여행지를 불러오지 못했어요';
