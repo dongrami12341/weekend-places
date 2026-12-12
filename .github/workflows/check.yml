@@ -26,6 +26,7 @@ jobs:
           node --check app.js
           node tests/indoor-filter.test.cjs
           node tests/place-images.cjs
+          node tests/escape.test.cjs
       - name: Validate place data and load all images
         if: success() || failure()
         run: python scripts/check_places.py
