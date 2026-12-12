@@ -60,7 +60,7 @@ async function start() {
     if (location.protocol === 'file:') {
       data = JSON.parse(document.querySelector('#places-data').textContent);
     } else {
-      const response = await fetch('./data/places.json');
+      const response = await fetch('./data/places.json?v=lab7');
       if (!response.ok) throw new Error('Data unavailable');
       data = await response.json();
     }
