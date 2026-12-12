@@ -20,6 +20,7 @@ class Element {
     this.hidden = true;
     this.disabled = true;
   }
+  get childNodes() { return this.children; }
   append(...nodes) { this.children.push(...nodes); }
   replaceChildren(...nodes) { this.children = nodes; }
   setAttribute(name, value) { this.attributes[name] = value; }
@@ -36,7 +37,7 @@ async function mount(protocol, input = data) {
   get('#places-data').textContent = JSON.stringify(protocol === 'file:' && input === data ? embedded : input);
   let fetched = false;
   await vm.runInNewContext(app, {
-    document: { createElement: tag => new Element(tag), querySelector: get },
+    document: { createElement: tag => new Element(tag), createTextNode: text => Object.assign(new Element('#text'), {textContent: text}), querySelector: get },
     location: { protocol }, URL,
     fetch: async () => { fetched = true; return { ok: true, json: async () => input }; },
   });

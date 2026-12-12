@@ -3,6 +3,7 @@ const vm = require('node:vm');
 const assert = require('node:assert/strict');
 class Node {
   constructor(tag) { this.tag=tag; this.children=[]; this.attributes={}; this.events={}; this.hidden=false; this.textContent=''; }
+  querySelector(tag){ return this.children.find(node => node.tag === tag); }
   get childNodes(){ return this.children; }
   append(...nodes){ for(const n of nodes){n.parent=this;this.children.push(n);} }
   replaceChildren(...nodes){ this.children=[];this.append(...nodes); }
@@ -14,7 +15,7 @@ const data=JSON.parse(fs.readFileSync('data/places.json','utf8'));
 const html=fs.readFileSync('index.html','utf8');
 const embedded=html.match(/<script id="places-data" type="application\/json">([\s\S]*?)<\/script>/)[1];
 assert.deepEqual(JSON.parse(embedded),data);
-const nodes=Object.fromEntries(['#places-data','#regions','#result-title','#result-count','#empty','#empty h3','#places','#error'].map(k=>[k,new Node('div')]));
+const nodes=Object.fromEntries(['#filter-all','#filter-indoor','#empty p','#places-data','#regions','#result-title','#result-count','#empty','#empty h3','#places','#error'].map(k=>[k,new Node('div')]));
 nodes['#places-data'].textContent=embedded;nodes['#error'].hidden=true;
 const context={document:{createElement:t=>new Node(t),createTextNode:t=>Object.assign(new Node('#text'),{textContent:t}),querySelector:s=>nodes[s]},location:{protocol:'file:'},URL,fetch:()=>{throw Error('file mode must not fetch');}};
 vm.runInNewContext(fs.readFileSync('app.js','utf8'),context);
