@@ -21,7 +21,8 @@ class Element {
     this.disabled = true;
   }
   get childNodes() { return this.children; }
-  append(...nodes) { this.children.push(...nodes); }
+  append(...nodes) { for (const node of nodes) { node.parent = this; this.children.push(node); } }
+  remove() { this.parent.children = this.parent.children.filter(node => node !== this); }
   replaceChildren(...nodes) { this.children = nodes; }
   setAttribute(name, value) { this.attributes[name] = value; }
   addEventListener(name, handler) { this.listeners[name] = handler; }
@@ -37,13 +38,14 @@ async function mount(protocol, input = data) {
   get('#places-data').textContent = JSON.stringify(protocol === 'file:' && input === data ? embedded : input);
   let fetched = false;
   await vm.runInNewContext(app, {
-    document: { createElement: tag => new Element(tag), createTextNode: text => Object.assign(new Element('#text'), {textContent: text}), querySelector: get },
+    document: { createElement: tag => new Element(tag), createTextNode: text => Object.assign(new Element("#text"), { textContent: text }), querySelector: get },
     location: { protocol }, URL,
     fetch: async () => { fetched = true; return { ok: true, json: async () => input }; },
   });
   return {
     get, fetched,
     region: name => get('#regions').children.find(node => node.textContent === name),
+    cards: () => get('#places').children,
     names: () => get('#places').children.map(card => card.querySelector('h4').textContent),
   };
 }
@@ -85,6 +87,11 @@ for (const protocol of ['https:', 'file:']) {
       view.get('#filter-indoor').click();
       const expected = data.places.filter(place => place.region === region && place.indoor);
       assert.deepEqual(view.names(), expected.map(place => place.name));
+      view.cards().forEach((card, index) => {
+        const media = card.querySelector('figure');
+        assert.ok(media);
+        assert.equal(media.children[0].querySelector('img').src, expected[index].image);
+      });
       assert.equal(view.get('#empty').hidden, expected.length > 0);
       view.get('#filter-all').click();
     }

@@ -18,3 +18,5 @@
 5. 새 브랜치를 push하고 PR을 만듭니다. Actions의 `place-data-check`가 통과해야 main에 병합할 수 있습니다.
 
 GitHub Pages는 main의 루트 폴더를 게시합니다. 병합 뒤 `pages build and deployment`가 성공하면 공개 주소에 반영됩니다. 외부 이미지가 실패하면 검사 로그의 주소를 수정하거나 `images/`의 SVG 임시 그림으로 교체합니다.
+
+게시 시 이전 파일 캐시가 남지 않도록 CSS·JavaScript·JSON URL에 `v=lab7` 버전을 붙였습니다. 파일을 바꾸어 다시 게시할 때 이 버전도 함께 갱신하세요.
