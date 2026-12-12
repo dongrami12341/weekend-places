@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#245ce5">
+  <meta name="description" content="서울, 부산, 강릉의 대표 명소에서 이번 주말 여행지를 골라 보세요.">
+  <title>주말 어디갈까</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="./index.html"><span class="brand-mark" aria-hidden="true">✳</span> 주말 어디갈까</a><span class="top-note">가까운 곳부터, 가볍게 떠나요</span></header>
+  <main>
+    <section class="hero">
+      <div class="hero-copy"><p class="eyebrow">이번 주말, 어디 갈지 고민될 때</p><h1>좋은 주말은<br>작은 여행에서.</h1><p class="intro">익숙한 도시에서 발견하는 새로운 풍경.<br>마음이 향하는 지역을 골라 보세요.</p><a class="hero-link" href="#destinations">여행지 둘러보기</a></div>
+      <div class="landscape" aria-hidden="true"><div class="sun"></div><div class="cloud cloud-one"></div><div class="cloud cloud-two"></div><div class="hill hill-back"></div><div class="hill hill-front"></div><div class="sea"></div><div class="ripple r1"></div><div class="ripple r2"></div><span class="travel-tag">WEEKEND GETAWAY</span><div class="ticket">이번 주말의 목적지<br><strong>어디든 좋아요.</strong><span>산책 · 풍경 · 작은 발견</span></div></div>
+    </section>
+    <section id="destinations" class="destinations" aria-labelledby="choose-title">
+      <div class="section-top"><div><p class="eyebrow">마음이 향하는 곳</p><h2 id="choose-title">어디로 떠나볼까요?</h2></div><span class="region-hint">지역을 선택해 보세요</span></div>
+      <div id="regions" class="regions" role="group" aria-label="여행 지역 선택"></div>
+      <div class="results-heading"><h3 id="result-title">여행지를 불러오는 중</h3><p id="result-count" role="status" aria-live="polite"></p></div>
+      <div id="places" class="cards" aria-labelledby="result-title"></div>
+      <div id="empty" class="empty" hidden><span aria-hidden="true">☀</span><h3>제주 여행지를 준비하고 있어요</h3><p>곧 새로운 장소로 만나요.<br>그동안 다른 지역의 명소를 둘러보세요.</p></div>
+      <p id="error" class="error" role="alert" hidden>여행지 데이터를 읽지 못했어요. 파일을 확인한 뒤 다시 열어 주세요.</p>
+      <noscript><p>지역별 여행지를 보려면 브라우저의 JavaScript를 켜 주세요.</p></noscript>
+    </section>
+  </main>
+  <footer><span class="brand">✳ 주말 어디갈까</span><p>멀리 가지 않아도, 여행은 시작되니까.</p></footer>
+  <script id="places-data" type="application/json">{
+  "regions": [
+    "서울",
+    "부산",
+    "강릉",
+    "제주"
+  ],
+  "places": [
+    {
+      "region": "서울",
+      "name": "경복궁",
+      "desc": "조선 왕실의 역사를 만나는 궁궐",
+      "kind": "궁궐",
+      "source": "https://korean.visitseoul.net/AboutSeoul"
+    },
+    {
+      "region": "서울",
+      "name": "창덕궁",
+      "desc": "조선의 전통문화를 품은 궁궐",
+      "kind": "궁궐",
+      "source": "https://korean.visitseoul.net/AboutSeoul"
+    },
+    {
+      "region": "서울",
+      "name": "북촌한옥마을",
+      "desc": "전통 한옥과 골목길이 어우러진 마을",
+      "kind": "마을",
+      "source": "https://korean.visitseoul.net/walking-tour/도보관광-북촌한옥마을/KON000622"
+    },
+    {
+      "region": "서울",
+      "name": "남산서울타워",
+      "desc": "서울 전경을 내려다보는 남산의 전망탑",
+      "kind": "전망대",
+      "source": "https://korean.visitseoul.net/attractions/남산서울타워/KOP000036"
+    },
+    {
+      "region": "서울",
+      "name": "국립중앙박물관",
+      "desc": "한국의 역사와 문화유산을 만나는 박물관",
+      "kind": "박물관",
+      "source": "https://korean.visitseoul.net/attractions/국립중앙박물관_/433"
+    },
+    {
+      "region": "서울",
+      "name": "서울숲",
+      "desc": "숲과 잔디밭이 어우러진 도심 공원",
+      "kind": "공원",
+      "source": "https://www.sd.go.kr/tour/contents.do?key=1887"
+    },
+    {
+      "region": "서울",
+      "name": "청계천",
+      "desc": "도심을 흐르는 물길을 따라 걷는 명소",
+      "kind": "하천",
+      "source": "https://korean.visitseoul.net/nature/청계천/KOP000034"
+    },
+    {
+      "region": "서울",
+      "name": "북한산국립공원",
+      "desc": "바위 봉우리와 계곡이 어우러진 산",
+      "kind": "산",
+      "source": "https://korean.visitseoul.net/area/북한산국립공원/KOP000369"
+    },
+    {
+      "region": "서울",
+      "name": "덕수궁",
+      "desc": "왕실의 역사와 옛 건축을 만나는 궁궐",
+      "kind": "궁궐",
+      "source": "https://korean.visitseoul.net/walking-tour/야간-덕수궁_/1051"
+    },
+    {
+      "region": "서울",
+      "name": "여의도한강공원",
+      "desc": "한강 풍경을 즐기는 도심 속 휴식처",
+      "kind": "공원",
+      "source": "https://hangang.seoul.go.kr/www/contents/669.do?lt=&mid=473"
+    },
+    {
+      "region": "부산",
+      "name": "해운대해수욕장",
+      "desc": "넓은 백사장이 펼쳐진 부산 대표 해변",
+      "kind": "바다",
+      "source": "https://www.haeundae.go.kr/tour/index.do?menuCd=DOM_000000302001000000"
+    },
+    {
+      "region": "부산",
+      "name": "태종대",
+      "desc": "해안 절벽과 울창한 숲이 만나는 명소",
+      "kind": "해안",
+      "source": "https://www.busan.go.kr/bhpplace0401"
+    },
+    {
+      "region": "부산",
+      "name": "감천문화마을",
+      "desc": "산비탈 집들과 골목길이 이어지는 마을",
+      "kind": "마을",
+      "source": "https://council.saha.go.kr/tour/contents.do?mId=0101010000"
+    },
+    {
+      "region": "부산",
+      "name": "범어사",
+      "desc": "금정산 자락에 자리한 유서 깊은 사찰",
+      "kind": "사찰",
+      "source": "https://www.visitbusan.net/kr/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=392"
+    },
+    {
+      "region": "부산",
+      "name": "해동용궁사",
+      "desc": "바다와 맞닿아 있는 기장의 사찰",
+      "kind": "사찰",
+      "source": "https://www.citytourbusan.com/m/04info/ko.pdf"
+    },
+    {
+      "region": "부산",
+      "name": "동백섬",
+      "desc": "동백나무와 소나무 숲을 걷는 해안 명소",
+      "kind": "해안",
+      "source": "https://www.citytourbusan.com/m/04info/ko.pdf"
+    },
+    {
+      "region": "부산",
+      "name": "송도해수욕장",
+      "desc": "백사장과 해안 산책로를 즐기는 해변",
+      "kind": "바다",
+      "source": "https://www.visitbusan.net/kr/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=392"
+    },
+    {
+      "region": "부산",
+      "name": "용두산공원",
+      "desc": "부산 도심에 자리한 대표 공원",
+      "kind": "공원",
+      "source": "https://www.visitbusan.net/kr/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=392"
+    },
+    {
+      "region": "부산",
+      "name": "오륙도",
+      "desc": "부산 앞바다에 솟은 바위섬 명소",
+      "kind": "섬",
+      "source": "https://www.visitbusan.net/kr/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=392"
+    },
+    {
+      "region": "부산",
+      "name": "복천박물관",
+      "desc": "복천동 고분군의 출토 유물을 보는 곳",
+      "kind": "박물관",
+      "source": "https://www.visitbusan.net/kr/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=392"
+    },
+    {
+      "region": "강릉",
+      "name": "경포해변",
+      "desc": "동해 바다를 만나는 강릉 대표 해변",
+      "kind": "바다",
+      "source": "https://coast.mof.go.kr/coastScene/coastWayView.do?dt2=330&road_no=37"
+    },
+    {
+      "region": "강릉",
+      "name": "경포대",
+      "desc": "관동팔경의 풍류를 간직한 누각",
+      "kind": "누각",
+      "source": "https://www.kh.or.kr/visit/kor/road/2/view.do?key=2408220002"
+    },
+    {
+      "region": "강릉",
+      "name": "오죽헌",
+      "desc": "율곡 이이가 태어난 유서 깊은 고택",
+      "kind": "고택",
+      "source": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=84e1f22f-9bd0-43ef-a405-96d26793d04c"
+    },
+    {
+      "region": "강릉",
+      "name": "안목해변",
+      "desc": "동해의 바다 풍경을 즐기는 해변",
+      "kind": "바다",
+      "source": "https://coast.mof.go.kr/coastScene/coastWayView.do?dt2=330&road_no=37"
+    },
+    {
+      "region": "강릉",
+      "name": "송정해변",
+      "desc": "호젓한 동해 풍경을 만나는 해변",
+      "kind": "바다",
+      "source": "https://coast.mof.go.kr/coastScene/coastWayView.do?dt2=330&road_no=37"
+    },
+    {
+      "region": "강릉",
+      "name": "강릉 선교장",
+      "desc": "조선 사대부의 생활을 엿보는 고택",
+      "kind": "고택",
+      "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=c34935ed-c697-4483-b150-fc20f1f32493"
+    },
+    {
+      "region": "강릉",
+      "name": "경포호",
+      "desc": "소나무와 벚나무가 둘러싼 호수",
+      "kind": "호수",
+      "source": "https://access.visitkorea.or.kr/ms/detail.do?cotId=8f82f247-b041-4223-8d0b-ab9deaa81ce6"
+    },
+    {
+      "region": "강릉",
+      "name": "허균·허난설헌 기념관",
+      "desc": "허균과 허난설헌의 문학을 만나는 곳",
+      "kind": "기념관",
+      "source": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=2d66ac5b-201e-4973-a2fc-258ebae1f7f9"
+    },
+    {
+      "region": "강릉",
+      "name": "소돌아들바위공원",
+      "desc": "파도와 바람이 빚은 기암을 보는 공원",
+      "kind": "공원",
+      "source": "https://access.visitkorea.or.kr/ms/detail.do?cotId=31ca4383-d0f5-4c50-a24a-6553e358dd78"
+    },
+    {
+      "region": "강릉",
+      "name": "정동진해변",
+      "desc": "일출과 길게 펼쳐진 모래사장의 해변",
+      "kind": "바다",
+      "source": "https://gfc.filmkorea.or.kr/location/location_view.jsp?id=295433&page=255"
+    }
+  ]
+}</script>
+</body>
+</html>
+
