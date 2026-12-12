@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-labelledby="title desc">
+<title id="title">소돌아들바위공원 임시 그림</title><desc id="desc">동해의 푸른 파도와 바닷가의 크고 작은 기암을 그린 풍경. 실제 사진이 아닌 임시 일러스트입니다.</desc>
+<rect width="800" height="500" fill="#dfeff1"/><circle cx="657" cy="108" r="48" fill="#f5d69d"/>
+<path d="M0 236Q220 220 420 240T800 235V500H0Z" fill="#76b5be"/>
+<path d="M0 310Q210 275 410 320T800 298V500H0Z" fill="#4c96aa"/>
+<path d="M0 421L85 355L140 374L230 284L294 328L345 239L389 243L433 345L501 333L570 413L650 367L800 430V500H0Z" fill="#526c72"/>
+<path d="M214 367L230 284L294 328L271 389ZM326 340L345 239L389 243L371 341ZM496 375L501 333L570 413L540 435Z" fill="#8da1a2"/>
+<path d="M60 330Q105 315 150 331M448 284Q510 264 567 282M592 346Q657 321 727 344M18 454Q92 430 157 448M384 449Q442 433 500 453" fill="none" stroke="#d8f1ed" stroke-width="7" stroke-linecap="round"/>
+<path d="M0 480Q180 450 293 489T800 475V500H0Z" fill="#d1c4a5"/>
+<text x="40" y="57" font-family="sans-serif" font-size="18" fill="#365c66" letter-spacing="4">SODOL · GANGNEUNG</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-labelledby="title desc">
+<title id="title">복천박물관 임시 그림</title><desc id="desc">언덕의 둥근 고분과 박물관 건물을 따뜻한 색으로 그린 풍경. 실제 사진이 아닌 임시 일러스트입니다.</desc>
+<rect width="800" height="500" fill="#eaf1ed"/><circle cx="660" cy="100" r="46" fill="#edc981"/>
+<path d="M0 286Q140 110 330 273Q520 120 800 260V500H0Z" fill="#a0b7a1"/>
+<path d="M0 365Q240 240 420 348Q630 240 800 335V500H0Z" fill="#6e947b"/>
+<path d="M50 371Q120 245 190 371M170 380Q265 225 360 380" fill="#88aa7a"/>
+<path d="M380 255H690V385H380Z" fill="#e5d9bf"/><path d="M365 255L530 202L708 255Z" fill="#5e6f66"/>
+<path d="M395 277H675V295H395Z" fill="#b7a888"/><path d="M420 314H463V385H420ZM489 314H532V385H489ZM558 314H601V385H558ZM625 314H660V385H625Z" fill="#536f68"/>
+<path d="M475 500L510 385H558L615 500" fill="#e6d3ae"/>
+<g fill="#406b59"><circle cx="743" cy="290" r="33"/><rect x="736" y="300" width="14" height="93"/><circle cx="43" cy="308" r="27"/></g>
+<text x="40" y="57" font-family="sans-serif" font-size="18" fill="#35574c" letter-spacing="4">BOKCHEON · BUSAN</text>
+</svg>
