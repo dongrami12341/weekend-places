@@ -13,7 +13,15 @@
       "desc": "조선 왕실의 역사를 만나는 궁궐",
       "kind": "궁궐",
       "source": "https://korean.visitseoul.net/AboutSeoul",
-      "indoor": false
+      "indoor": false,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg/960px-%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg",
+      "imageAlt": "경복궁 대표 사진",
+      "imageCredit": {
+        "author": "서울관광 아카이브",
+        "source": "https://commons.wikimedia.org/wiki/File:%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg",
+        "license": "KOGL Type 1",
+        "licenseUrl": "http://www.kogl.or.kr/info/licenseType1.do"
+      }
     },
     {
       "region": "서울",
@@ -21,7 +29,15 @@
       "desc": "조선의 전통문화를 품은 궁궐",
       "kind": "궁궐",
       "source": "https://korean.visitseoul.net/AboutSeoul",
-      "indoor": false
+      "indoor": false,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/%EC%B0%BD%EB%8D%95%EA%B6%81_%EC%A0%84%EA%B2%BD_%282012%29.jpg/960px-%EC%B0%BD%EB%8D%95%EA%B6%81_%EC%A0%84%EA%B2%BD_%282012%29.jpg",
+      "imageAlt": "창덕궁 대표 사진",
+      "imageCredit": {
+        "author": "문화재청",
+        "source": "https://commons.wikimedia.org/wiki/File:%EC%B0%BD%EB%8D%95%EA%B6%81_%EC%A0%84%EA%B2%BD_%282012%29.jpg",
+        "license": "KOGL Type 1",
+        "licenseUrl": "http://www.kogl.or.kr/info/licenseType1.do"
+      }
     },
     {
       "region": "서울",
@@ -29,7 +45,15 @@
       "desc": "전통 한옥과 골목길이 어우러진 마을",
       "kind": "마을",
       "source": "https://korean.visitseoul.net/walking-tour/도보관광-북촌한옥마을/KON000622",
-      "indoor": false
+      "indoor": false,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Bukchon_Hanok_Village_01.jpg/960px-Bukchon_Hanok_Village_01.jpg",
+      "imageAlt": "북촌한옥마을 대표 사진",
+      "imageCredit": {
+        "author": "Bgag",
+        "source": "https://commons.wikimedia.org/wiki/File:Bukchon_Hanok_Village_01.jpg",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      }
     },
     {
       "region": "서울",
@@ -37,7 +61,15 @@
       "desc": "서울 전경을 내려다보는 남산의 전망탑",
       "kind": "전망대",
       "source": "https://korean.visitseoul.net/attractions/남산서울타워/KOP000036",
-      "indoor": false
+      "indoor": false,
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/a6/NamsanTower_%28Cropped%29.jpeg/500px-NamsanTower_%28Cropped%29.jpeg",
+      "imageAlt": "남산서울타워 대표 사진",
+      "imageCredit": {
+        "author": "EasyKL",
+        "source": "https://en.wikipedia.org/wiki/File:NamsanTower_%28Cropped%29.jpeg",
+        "license": "CC-BY-SA-3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
     },
     {
       "region": "서울",
@@ -45,7 +77,15 @@
       "desc": "한국의 역사와 문화유산을 만나는 박물관",
       "kind": "박물관",
       "source": "https://korean.visitseoul.net/attractions/국립중앙박물관_/433",
-      "indoor": true
+      "indoor": true,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/National_Museum_of_Korea%2C_Seoul_%282%29_%2840236586235%29.jpg/960px-National_Museum_of_Korea%2C_Seoul_%282%29_%2840236586235%29.jpg",
+      "imageAlt": "국립중앙박물관 대표 사진",
+      "imageCredit": {
+        "author": "Richard Mortel from Riyadh, Saudi Arabia",
+        "source": "https://commons.wikimedia.org/wiki/File:National_Museum_of_Korea%2C_Seoul_%282%29_%2840236586235%29.jpg",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      }
     },
     {
       "region": "서울",
@@ -53,7 +93,15 @@
       "desc": "숲과 잔디밭이 어우러진 도심 공원",
       "kind": "공원",
       "source": "https://www.sd.go.kr/tour/contents.do?key=1887",
-      "indoor": false
+      "indoor": false,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f5/SeoulForest.jpg",
+      "imageAlt": "서울숲 대표 사진",
+      "imageCredit": {
+        "author": "JeongAhn",
+        "source": "https://en.wikipedia.org/wiki/File:SeoulForest.jpg",
+        "license": "Public domain",
+        "licenseUrl": "https://en.wikipedia.org/wiki/File:SeoulForest.jpg#Licensing"
+      }
     },
     {
       "region": "서울",
@@ -61,7 +109,15 @@
       "desc": "도심을 흐르는 물길을 따라 걷는 명소",
       "kind": "하천",
       "source": "https://korean.visitseoul.net/nature/청계천/KOP000034",
-      "indoor": false
+      "indoor": false,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Cheonggyecheon_stream_at_sunrise_with_trees_in_Seoul.jpg/960px-Cheonggyecheon_stream_at_sunrise_with_trees_in_Seoul.jpg",
+      "imageAlt": "청계천 대표 사진",
+      "imageCredit": {
+        "author": "Basile Morin",
+        "source": "https://en.wikipedia.org/wiki/File:Cheonggyecheon_stream_at_sunrise_with_trees_in_Seoul.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "region": "서울",
@@ -69,7 +125,15 @@
       "desc": "바위 봉우리와 계곡이 어우러진 산",
       "kind": "산",
       "source": "https://korean.visitseoul.net/area/북한산국립공원/KOP000369",
-      "indoor": false
+      "indoor": false,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Bukhansan_National_Park_2006-03-28.JPG/960px-Bukhansan_National_Park_2006-03-28.JPG",
+      "imageAlt": "북한산국립공원 대표 사진",
+      "imageCredit": {
+        "author": "Geomr~commonswiki",
+        "source": "https://commons.wikimedia.org/wiki/File:Bukhansan_National_Park_2006-03-28.JPG",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
     },
     {
       "region": "서울",
@@ -77,7 +141,15 @@
       "desc": "왕실의 역사와 옛 건축을 만나는 궁궐",
       "kind": "궁궐",
       "source": "https://korean.visitseoul.net/walking-tour/야간-덕수궁_/1051",
-      "indoor": false
+      "indoor": false,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/%EB%8D%95%EC%88%98%EA%B6%81_%EC%A0%84%EA%B2%BD_%282013%29.jpg/960px-%EB%8D%95%EC%88%98%EA%B6%81_%EC%A0%84%EA%B2%BD_%282013%29.jpg",
+      "imageAlt": "덕수궁 대표 사진",
+      "imageCredit": {
+        "author": "문화재청",
+        "source": "https://en.wikipedia.org/wiki/File:%EB%8D%95%EC%88%98%EA%B6%81_%EC%A0%84%EA%B2%BD_(2013).jpg",
+        "license": "KOGL Type 1",
+        "licenseUrl": "http://www.kogl.or.kr/info/licenseType1.do"
+      }
     },
     {
       "region": "서울",
@@ -85,7 +157,15 @@
       "desc": "한강 풍경을 즐기는 도심 속 휴식처",
       "kind": "공원",
       "source": "https://hangang.seoul.go.kr/www/contents/669.do?lt=&mid=473",
-      "indoor": false
+      "indoor": false,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Yeouido_Hangang_Park_from_Mapo_Bridge_1.jpg/960px-Yeouido_Hangang_Park_from_Mapo_Bridge_1.jpg",
+      "imageAlt": "여의도한강공원 대표 사진",
+      "imageCredit": {
+        "author": "kallerna",
+        "source": "https://commons.wikimedia.org/wiki/File:Yeouido_Hangang_Park_from_Mapo_Bridge_1.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "region": "부산",
@@ -93,7 +173,15 @@
       "desc": "넓은 백사장이 펼쳐진 부산 대표 해변",
       "kind": "바다",
       "source": "https://www.haeundae.go.kr/tour/index.do?menuCd=DOM_000000302001000000",
-      "indoor": false
+      "indoor": false,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Haeundae_Beach_May_2024.jpg/960px-Haeundae_Beach_May_2024.jpg",
+      "imageAlt": "해운대해수욕장 대표 사진",
+      "imageCredit": {
+        "author": "Brit in Seoul",
+        "source": "https://commons.wikimedia.org/wiki/File:Haeundae_Beach_May_2024.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "region": "부산",
@@ -101,7 +189,15 @@
       "desc": "해안 절벽과 울창한 숲이 만나는 명소",
       "kind": "해안",
       "source": "https://www.busan.go.kr/bhpplace0401",
-      "indoor": false
+      "indoor": false,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Korea-Busan-Taejongdae-03.jpg/960px-Korea-Busan-Taejongdae-03.jpg",
+      "imageAlt": "태종대 대표 사진",
+      "imageCredit": {
+        "author": "*intacto",
+        "source": "https://commons.wikimedia.org/wiki/File:Korea-Busan-Taejongdae-03.jpg",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      }
     },
     {
       "region": "부산",
@@ -109,7 +205,15 @@
       "desc": "산비탈 집들과 골목길이 이어지는 마을",
       "kind": "마을",
       "source": "https://council.saha.go.kr/tour/contents.do?mId=0101010000",
-      "indoor": false
+      "indoor": false,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Gamcheon_Houses%2C_2024.jpg/960px-Gamcheon_Houses%2C_2024.jpg",
+      "imageAlt": "감천문화마을 대표 사진",
+      "imageCredit": {
+        "author": "Bl00dnFl4mes",
+        "source": "https://commons.wikimedia.org/wiki/File:Gamcheon_Houses%2C_2024.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "region": "부산",
@@ -117,7 +221,15 @@
       "desc": "금정산 자락에 자리한 유서 깊은 사찰",
       "kind": "사찰",
       "source": "https://www.visitbusan.net/kr/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=392",
-      "indoor": false
+      "indoor": false,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Beomeosa_Temples.JPG/960px-Beomeosa_Temples.JPG",
+      "imageAlt": "범어사 대표 사진",
+      "imageCredit": {
+        "author": "User: (WT-shared) Jpatokal at wts wikivoyage",
+        "source": "https://commons.wikimedia.org/wiki/File:Beomeosa_Temples.JPG",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "region": "부산",
@@ -125,7 +237,15 @@
       "desc": "바다와 맞닿아 있는 기장의 사찰",
       "kind": "사찰",
       "source": "https://www.citytourbusan.com/m/04info/ko.pdf",
-      "indoor": false
+      "indoor": false,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/%ED%95%B4%EB%8F%99%EC%9A%A9%EA%B6%81%EC%82%AC_%EC%82%AC%EC%B0%B0_%EC%A0%84%EA%B2%BD.jpg/960px-%ED%95%B4%EB%8F%99%EC%9A%A9%EA%B6%81%EC%82%AC_%EC%82%AC%EC%B0%B0_%EC%A0%84%EA%B2%BD.jpg",
+      "imageAlt": "해동용궁사 대표 사진",
+      "imageCredit": {
+        "author": "박혜민",
+        "source": "https://commons.wikimedia.org/wiki/File:%ED%95%B4%EB%8F%99%EC%9A%A9%EA%B6%81%EC%82%AC_%EC%82%AC%EC%B0%B0_%EC%A0%84%EA%B2%BD.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     },
     {
       "region": "부산",
@@ -133,7 +253,15 @@
       "desc": "동백나무와 소나무 숲을 걷는 해안 명소",
       "kind": "해안",
       "source": "https://www.citytourbusan.com/m/04info/ko.pdf",
-      "indoor": false
+      "indoor": false,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Dongbaek_island_Busan.jpg/960px-Dongbaek_island_Busan.jpg",
+      "imageAlt": "동백섬 대표 사진",
+      "imageCredit": {
+        "author": "Michiel1972",
+        "source": "https://en.wikipedia.org/wiki/File:Dongbaek_island_Busan.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     },
     {
       "region": "부산",
@@ -141,7 +269,15 @@
       "desc": "백사장과 해안 산책로를 즐기는 해변",
       "kind": "바다",
       "source": "https://www.visitbusan.net/kr/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=392",
-      "indoor": false
+      "indoor": false,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Busan_-_Songdo_beach.jpg/960px-Busan_-_Songdo_beach.jpg",
+      "imageAlt": "송도해수욕장 대표 사진",
+      "imageCredit": {
+        "author": "Michiel1972",
+        "source": "https://commons.wikimedia.org/wiki/File:Busan_-_Songdo_beach.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     },
     {
       "region": "부산",
@@ -149,7 +285,15 @@
       "desc": "부산 도심에 자리한 대표 공원",
       "kind": "공원",
       "source": "https://www.visitbusan.net/kr/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=392",
-      "indoor": false
+      "indoor": false,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Busan_Tower_and_Yongdusan_Park_20200522_003.jpg/960px-Busan_Tower_and_Yongdusan_Park_20200522_003.jpg",
+      "imageAlt": "용두산공원 대표 사진",
+      "imageCredit": {
+        "author": "Mobius6",
+        "source": "https://en.wikipedia.org/wiki/File:Busan_Tower_and_Yongdusan_Park_20200522_003.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "region": "부산",
@@ -157,7 +301,15 @@
       "desc": "부산 앞바다에 솟은 바위섬 명소",
       "kind": "섬",
       "source": "https://www.visitbusan.net/kr/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=392",
-      "indoor": false
+      "indoor": false,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Oryukdo_in_2018.jpg/960px-Oryukdo_in_2018.jpg",
+      "imageAlt": "오륙도 대표 사진",
+      "imageCredit": {
+        "author": "Garam",
+        "source": "https://en.wikipedia.org/wiki/File:Oryukdo_in_2018.jpg",
+        "license": "Attribution",
+        "licenseUrl": "https://en.wikipedia.org/wiki/File:Oryukdo_in_2018.jpg#Licensing"
+      }
     },
     {
       "region": "부산",
@@ -165,7 +317,10 @@
       "desc": "복천동 고분군의 출토 유물을 보는 곳",
       "kind": "박물관",
       "source": "https://www.visitbusan.net/kr/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=392",
-      "indoor": true
+      "indoor": true,
+      "image": "images/bokcheon-museum.svg",
+      "imageAlt": "복천박물관의 분위기를 그린 임시 그림",
+      "imageType": "illustration"
     },
     {
       "region": "강릉",
@@ -173,7 +328,15 @@
       "desc": "동해 바다를 만나는 강릉 대표 해변",
       "kind": "바다",
       "source": "https://coast.mof.go.kr/coastScene/coastWayView.do?dt2=330&road_no=37",
-      "indoor": false
+      "indoor": false,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Gyeongpo_Beach.jpg/960px-Gyeongpo_Beach.jpg",
+      "imageAlt": "경포해변 대표 사진",
+      "imageCredit": {
+        "author": "G43",
+        "source": "https://commons.wikimedia.org/wiki/File:Gyeongpo_Beach.jpg",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      }
     },
     {
       "region": "강릉",
@@ -181,7 +344,15 @@
       "desc": "관동팔경의 풍류를 간직한 누각",
       "kind": "누각",
       "source": "https://www.kh.or.kr/visit/kor/road/2/view.do?key=2408220002",
-      "indoor": false
+      "indoor": false,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Gyeongpodae.jpg/960px-Gyeongpodae.jpg",
+      "imageAlt": "경포대 대표 사진",
+      "imageCredit": {
+        "author": "Christophe95",
+        "source": "https://commons.wikimedia.org/wiki/File:Gyeongpodae.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "region": "강릉",
@@ -189,7 +360,15 @@
       "desc": "율곡 이이가 태어난 유서 깊은 고택",
       "kind": "고택",
       "source": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=84e1f22f-9bd0-43ef-a405-96d26793d04c",
-      "indoor": false
+      "indoor": false,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/20151003OjukheonDSC03018.jpg/960px-20151003OjukheonDSC03018.jpg",
+      "imageAlt": "오죽헌 대표 사진",
+      "imageCredit": {
+        "author": "최광모",
+        "source": "https://en.wikipedia.org/wiki/File:20151003OjukheonDSC03018.jpg",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      }
     },
     {
       "region": "강릉",
@@ -197,7 +376,15 @@
       "desc": "동해의 바다 풍경을 즐기는 해변",
       "kind": "바다",
       "source": "https://coast.mof.go.kr/coastScene/coastWayView.do?dt2=330&road_no=37",
-      "indoor": false
+      "indoor": false,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Anmok_Beach_20220430_001.jpg/960px-Anmok_Beach_20220430_001.jpg",
+      "imageAlt": "안목해변 대표 사진",
+      "imageCredit": {
+        "author": "Mobius6",
+        "source": "https://commons.wikimedia.org/wiki/File:Anmok_Beach_20220430_001.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "region": "강릉",
@@ -205,7 +392,15 @@
       "desc": "호젓한 동해 풍경을 만나는 해변",
       "kind": "바다",
       "source": "https://coast.mof.go.kr/coastScene/coastWayView.do?dt2=330&road_no=37",
-      "indoor": false
+      "indoor": false,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Songjeong_Beach_20220430_001.jpg/960px-Songjeong_Beach_20220430_001.jpg",
+      "imageAlt": "송정해변 대표 사진",
+      "imageCredit": {
+        "author": "Mobius6",
+        "source": "https://ko.wikipedia.org/wiki/%ED%8C%8C%EC%9D%BC:Songjeong_Beach_20220430_001.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "region": "강릉",
@@ -213,7 +408,15 @@
       "desc": "조선 사대부의 생활을 엿보는 고택",
       "kind": "고택",
       "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=c34935ed-c697-4483-b150-fc20f1f32493",
-      "indoor": false
+      "indoor": false,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Korea-Gangneung-Seongyojang-01.jpg/960px-Korea-Gangneung-Seongyojang-01.jpg",
+      "imageAlt": "강릉 선교장 대표 사진",
+      "imageCredit": {
+        "author": "Klaus314 at English Wikipedia",
+        "source": "https://commons.wikimedia.org/wiki/File:Korea-Gangneung-Seongyojang-01.jpg",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Korea-Gangneung-Seongyojang-01.jpg#Licensing"
+      }
     },
     {
       "region": "강릉",
@@ -221,7 +424,15 @@
       "desc": "소나무와 벚나무가 둘러싼 호수",
       "kind": "호수",
       "source": "https://access.visitkorea.or.kr/ms/detail.do?cotId=8f82f247-b041-4223-8d0b-ab9deaa81ce6",
-      "indoor": false
+      "indoor": false,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Gyeongpo_Lake_20220502_001.jpg/960px-Gyeongpo_Lake_20220502_001.jpg",
+      "imageAlt": "경포호 대표 사진",
+      "imageCredit": {
+        "author": "Mobius6",
+        "source": "https://en.wikipedia.org/wiki/File:Gyeongpo_Lake_20220502_001.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "region": "강릉",
@@ -229,7 +440,15 @@
       "desc": "허균과 허난설헌의 문학을 만나는 곳",
       "kind": "기념관",
       "source": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=2d66ac5b-201e-4973-a2fc-258ebae1f7f9",
-      "indoor": false
+      "indoor": false,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Nanseolheun_park_entrance.jpg/500px-Nanseolheun_park_entrance.jpg",
+      "imageAlt": "허균·허난설헌 기념관 대표 사진",
+      "imageCredit": {
+        "author": "User:Altostratus",
+        "source": "https://ko.wikipedia.org/wiki/%ED%8C%8C%EC%9D%BC:Nanseolheun_park_entrance.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "region": "강릉",
@@ -237,7 +456,10 @@
       "desc": "파도와 바람이 빚은 기암을 보는 공원",
       "kind": "공원",
       "source": "https://access.visitkorea.or.kr/ms/detail.do?cotId=31ca4383-d0f5-4c50-a24a-6553e358dd78",
-      "indoor": false
+      "indoor": false,
+      "image": "images/sodol-rock-park.svg",
+      "imageAlt": "소돌아들바위공원의 분위기를 그린 임시 그림",
+      "imageType": "illustration"
     },
     {
       "region": "강릉",
@@ -245,7 +467,15 @@
       "desc": "일출과 길게 펼쳐진 모래사장의 해변",
       "kind": "바다",
       "source": "https://gfc.filmkorea.or.kr/location/location_view.jsp?id=295433&page=255",
-      "indoor": false
+      "indoor": false,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Jeongdongjin_Beach.jpg/960px-Jeongdongjin_Beach.jpg",
+      "imageAlt": "정동진해변 대표 사진",
+      "imageCredit": {
+        "author": "Loewelad",
+        "source": "https://en.wikipedia.org/wiki/File:Jeongdongjin_Beach.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
     },
     {
       "region": "제주",
@@ -253,7 +483,15 @@
       "desc": "분화구와 푸른 바다의 풍경을 만나는 화산체",
       "kind": "산",
       "source": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500349",
-      "indoor": false
+      "indoor": false,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Seongsan_Ilchulbong_from_the_air.jpg/960px-Seongsan_Ilchulbong_from_the_air.jpg",
+      "imageAlt": "성산일출봉 대표 사진",
+      "imageCredit": {
+        "author": "English:  Korea.net / Korean Culture and Information Service한국어:  코리아넷 / 해외문화홍보원",
+        "source": "https://en.wikipedia.org/wiki/File:Seongsan_Ilchulbong_from_the_air.jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
     },
     {
       "region": "제주",
@@ -261,7 +499,15 @@
       "desc": "하얀 모래사장 너머로 비양도가 보이는 해변",
       "kind": "바다",
       "source": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500697",
-      "indoor": false
+      "indoor": false,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Hyeopjae.jpg/960px-Hyeopjae.jpg",
+      "imageAlt": "협재해수욕장 대표 사진",
+      "imageCredit": {
+        "author": "Lcarrion88",
+        "source": "https://commons.wikimedia.org/wiki/File:Hyeopjae.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "region": "제주",
@@ -269,7 +515,15 @@
       "desc": "해변과 해안 절경을 둘러보는 제주의 부속섬",
       "kind": "섬",
       "source": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500477",
-      "indoor": false
+      "indoor": false,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Udo%2C_Jeju_Province%2C_South_Korea_15.jpg/960px-Udo%2C_Jeju_Province%2C_South_Korea_15.jpg",
+      "imageAlt": "우도 대표 사진",
+      "imageCredit": {
+        "author": "제주영상문화산업진흥원-공공누리 제1유형",
+        "source": "https://en.wikipedia.org/wiki/File:Udo,_Jeju_Province,_South_Korea_15.jpg",
+        "license": "KOGL Type 1",
+        "licenseUrl": "http://www.kogl.or.kr/info/licenseType1.do"
+      }
     },
     {
       "region": "경상북도 경주시",
@@ -277,7 +531,15 @@
       "desc": "신라 불교문화와 석탑을 만나는 사찰",
       "kind": "사찰",
       "source": "https://search.gyeongju.go.kr/tour/page.do?mnu_uid=4729",
-      "indoor": false
+      "indoor": false,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Lotus_Flower_Bridge_and_Seven_Treasure_Bridge_at_Bulguksa_in_Gyeongju%2C_Korea.jpg/960px-Lotus_Flower_Bridge_and_Seven_Treasure_Bridge_at_Bulguksa_in_Gyeongju%2C_Korea.jpg",
+      "imageAlt": "불국사 대표 사진",
+      "imageCredit": {
+        "author": "Unknown author / Korea Copyright Commission",
+        "source": "https://commons.wikimedia.org/wiki/File:Lotus_Flower_Bridge_and_Seven_Treasure_Bridge_at_Bulguksa_in_Gyeongju%2C_Korea.jpg",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
     },
     {
       "region": "경상북도 경주시",
@@ -285,7 +547,15 @@
       "desc": "신라 석조 예술을 품은 석굴 사원",
       "kind": "사찰",
       "source": "https://search.gyeongju.go.kr/tour/page.do?mnu_uid=4729",
-      "indoor": false
+      "indoor": false,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Front_view_of_Seokguram_from_front_chamber.jpg/960px-Front_view_of_Seokguram_from_front_chamber.jpg",
+      "imageAlt": "석굴암 대표 사진",
+      "imageCredit": {
+        "author": "Seok-Hong, Han",
+        "source": "https://commons.wikimedia.org/wiki/File:Front_view_of_Seokguram_from_front_chamber.jpg",
+        "license": "KOGL Type 1",
+        "licenseUrl": "http://www.kogl.or.kr/info/licenseType1.do"
+      }
     },
     {
       "region": "경상북도 경주시",
@@ -293,7 +563,15 @@
       "desc": "신라의 천문 관측을 보여 주는 유적",
       "kind": "유적",
       "source": "https://search.gyeongju.go.kr/tour/page.do?mnu_uid=4729",
-      "indoor": false
+      "indoor": false,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Cheomseongdae_Observatory_under_blue_sky_in_Gyeongju_South_Korea.jpg/960px-Cheomseongdae_Observatory_under_blue_sky_in_Gyeongju_South_Korea.jpg",
+      "imageAlt": "첨성대 대표 사진",
+      "imageCredit": {
+        "author": "Basile Morin",
+        "source": "https://en.wikipedia.org/wiki/File:Cheomseongdae_Observatory_under_blue_sky_in_Gyeongju_South_Korea.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "region": "경상북도 경주시",
@@ -301,7 +579,15 @@
       "desc": "신라 왕실의 별궁 터와 연못",
       "kind": "유적",
       "source": "https://search.gyeongju.go.kr/tour/page.do?mnu_uid=4729",
-      "indoor": false
+      "indoor": false,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Water_reflection_of_Donggung_Palace_in_Wolji_Pond_at_blue_hour_in_Gyeongju_South_Korea.jpg/960px-Water_reflection_of_Donggung_Palace_in_Wolji_Pond_at_blue_hour_in_Gyeongju_South_Korea.jpg",
+      "imageAlt": "동궁과 월지 대표 사진",
+      "imageCredit": {
+        "author": "Basile Morin",
+        "source": "https://en.wikipedia.org/wiki/File:Water_reflection_of_Donggung_Palace_in_Wolji_Pond_at_blue_hour_in_Gyeongju_South_Korea.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "region": "경상북도 경주시",
@@ -309,7 +595,15 @@
       "desc": "신라의 고분들이 모여 있는 유적",
       "kind": "유적",
       "source": "https://www.gyeongju.go.kr/tour/page.do?area_uid=203&cmd=2&code_uid=1012&listType=&mnu_uid=2292&sortKwd=name&srchKwd=",
-      "indoor": false
+      "indoor": false,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Gyeongju_-_King_Tomb_Park_-_panoramio.jpg/960px-Gyeongju_-_King_Tomb_Park_-_panoramio.jpg",
+      "imageAlt": "대릉원 대표 사진",
+      "imageCredit": {
+        "author": "dokaspar",
+        "source": "https://commons.wikimedia.org/wiki/File:Gyeongju_-_King_Tomb_Park_-_panoramio.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
     },
     {
       "region": "경상북도 경주시",
@@ -317,7 +611,15 @@
       "desc": "신라의 역사와 문화유산을 만나는 곳",
       "kind": "박물관",
       "source": "https://www.gyeongju.go.kr/tour/page.do?mnu_uid=4722",
-      "indoor": true
+      "indoor": true,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Korea-Gyeongju.National.Museum-02.jpg/960px-Korea-Gyeongju.National.Museum-02.jpg",
+      "imageAlt": "국립경주박물관 대표 사진",
+      "imageCredit": {
+        "author": "by martinroell",
+        "source": "https://en.wikipedia.org/wiki/File:Korea-Gyeongju.National.Museum-02.jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
     },
     {
       "region": "경상북도 경주시",
@@ -325,7 +627,15 @@
       "desc": "남천 위에 복원된 신라의 목조 다리",
       "kind": "다리",
       "source": "https://www.gyeongju.go.kr/tour/page.do?mnu_uid=4722",
-      "indoor": false
+      "indoor": false,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/%E6%9C%88%E7%B2%BE%E6%A9%8B%2C_%E6%85%B6%E5%B7%9E%2C_%E5%BE%90%E7%BE%85%E4%BC%90%2C_%E9%9F%93%E5%9C%8B%2C_%E5%8D%97%E9%9F%93%2C_%E5%A4%A7%E9%9F%93%E6%B0%91%E5%9C%8B%2C_Woljeonggyo_Bridge%2C_Gyeongju%2C_South_Korea%2C_Republic_of_Korea%2C_ROK%2C_Daehan_Minguk%2C_%EC%9B%94%EC%A0%95%EA%B5%90%2C_%EA%B2%BD%EC%A3%BC%EC%8B%9C%2C_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%2845024173294%29.jpg/960px-thumbnail.jpg",
+      "imageAlt": "월정교 대표 사진",
+      "imageCredit": {
+        "author": "bryan...",
+        "source": "https://en.wikipedia.org/wiki/File:%E6%9C%88%E7%B2%BE%E6%A9%8B,_%E6%85%B6%E5%B7%9E,_%E5%BE%90%E7%BE%85%E4%BC%90,_%E9%9F%93%E5%9C%8B,_%E5%8D%97%E9%9F%93,_%E5%A4%A7%E9%9F%93%E6%B0%91%E5%9C%8B,_Woljeonggyo_Bridge,_Gyeongju,_South_Korea,_Republic_of_Korea,_ROK,_Daehan_Minguk,_%EC%9B%94%EC%A0%95%EA%B5%90,_%EA%B2%BD%EC%A3%BC%EC%8B%9C,_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_(45024173294).jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
     },
     {
       "region": "경상북도 경주시",
@@ -333,7 +643,15 @@
       "desc": "기와집과 초가가 어우러진 전통마을",
       "kind": "마을",
       "source": "https://www.gyeongju.go.kr/tour/page.do?area_uid=106&cmd=2&code_uid=1010&mnu_uid=4720",
-      "indoor": false
+      "indoor": false,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Yangdong_Village_02.jpg/960px-Yangdong_Village_02.jpg",
+      "imageAlt": "양동마을 대표 사진",
+      "imageCredit": {
+        "author": "Bernard Gagnon",
+        "source": "https://en.wikipedia.org/wiki/File:Yangdong_Village_02.jpg",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      }
     },
     {
       "region": "경상북도 경주시",
@@ -341,7 +659,15 @@
       "desc": "동해 바다에 자리한 문무왕의 수중릉",
       "kind": "왕릉",
       "source": "https://www.gyeongju.go.kr/tour_bak/page.do?mnu_uid=2549",
-      "indoor": false
+      "indoor": false,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Tomb_of_King_Munmu%28%EB%AC%B8%EB%AC%B4%EB%8C%80%EC%99%95%EB%A6%89%29.jpg/960px-Tomb_of_King_Munmu%28%EB%AC%B8%EB%AC%B4%EB%8C%80%EC%99%95%EB%A6%89%29.jpg",
+      "imageAlt": "문무대왕릉 대표 사진",
+      "imageCredit": {
+        "author": "Lee Geonju",
+        "source": "https://en.wikipedia.org/wiki/File:Tomb_of_King_Munmu(%EB%AC%B8%EB%AC%B4%EB%8C%80%EC%99%95%EB%A6%89).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
     },
     {
       "region": "경상북도 경주시",
@@ -349,7 +675,15 @@
       "desc": "호반길을 따라 풍경을 즐기는 호수",
       "kind": "호수",
       "source": "https://www.gyeongju.go.kr/tour_bak/page.do?mnu_uid=2557",
-      "indoor": false
+      "indoor": false,
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Bomun_Lake.jpg/960px-Bomun_Lake.jpg",
+      "imageAlt": "보문호 대표 사진",
+      "imageCredit": {
+        "author": "ProjectManhattan",
+        "source": "https://commons.wikimedia.org/wiki/File:Bomun_Lake.jpg",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      }
     }
   ]
 }

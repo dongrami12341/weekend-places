@@ -2,3 +2,12 @@
 
 .place-filters{display:flex;flex-wrap:wrap;gap:8px;margin:-14px 0 24px}.place-filters .region-button{padding:9px 18px;font-size:14px}
 
+
+/* Place photos: fixed ratio prevents layout shifts on load and failure. */
+.place-media{margin:0 0 20px;min-width:0}
+.place-image-frame{position:relative;aspect-ratio:8/5;overflow:hidden;border-radius:12px;background:#edf2ee}
+.place-image{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.place-image-fallback{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:linear-gradient(145deg,#e8f1eb,#d8e7df);color:#486b5c;font-size:13px}
+.place-image-fallback>span:first-child{font-size:42px}
+.image-credit{margin-top:8px;font-size:11px;line-height:1.6;color:#66736d;overflow-wrap:anywhere}
+.image-credit a{text-underline-offset:2px}

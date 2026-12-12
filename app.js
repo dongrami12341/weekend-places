@@ -6,6 +6,54 @@ function element(tag, className, text) {
   if (text !== undefined) node.textContent = text;
   return node;
 }
+// Keep the media area stable even when a remote image is missing or fails.
+function createPlaceMedia(place) {
+  const figure = element('figure', 'place-media');
+  const frame = element('div', 'place-image-frame');
+  const fallback = element('div', 'place-image-fallback');
+  const icon = element('span', '', icons[place.kind] || '📍');
+  icon.setAttribute('aria-hidden', 'true');
+  const message = element('span', '', '사진을 준비하고 있어요');
+  fallback.append(icon, message);
+  frame.append(fallback);
+  figure.append(frame);
+  if (!place.image) return figure;
+
+  const image = element('img', 'place-image');
+  image.alt = place.imageAlt || `${place.name} 대표 사진`;
+  image.width = 800;
+  image.height = 500;
+  image.loading = 'lazy';
+  image.decoding = 'async';
+  image.referrerPolicy = 'no-referrer';
+  const caption = element('figcaption', 'image-credit');
+  if (place.imageType === 'illustration') {
+    caption.textContent = '장소 분위기를 담은 임시 그림';
+  } else if (place.imageCredit) {
+    const credit = place.imageCredit;
+    const source = element('a', '', `사진: ${credit.author}`);
+    source.href = credit.source;
+    source.target = '_blank';
+    source.rel = 'noopener noreferrer';
+    const license = element('a', '', credit.license);
+    license.href = credit.licenseUrl;
+    license.target = '_blank';
+    license.rel = 'noopener noreferrer';
+    caption.append(source, document.createTextNode(' · '), license,
+      document.createTextNode(' · 화면에 맞게 잘라 표시'));
+  }
+  image.addEventListener('load', () => { fallback.hidden = true; });
+  image.addEventListener('error', () => {
+    image.remove();
+    fallback.hidden = false;
+    message.textContent = '사진을 불러오지 못했어요';
+    caption.hidden = true;
+  }, { once: true });
+  image.src = place.image;
+  frame.append(image);
+  if (caption.childNodes.length) figure.append(caption);
+  return figure;
+}
 async function start() {
   try {
     let data;
@@ -49,7 +97,7 @@ async function start() {
         const icon = element('span', 'place-icon', icons[place.kind] || '📍');
         icon.setAttribute('aria-hidden', 'true');
         top.append(icon, element('span', 'badge', place.kind));
-        card.append(top, element('h4', '', place.name), element('p', '', place.desc));
+        card.append(createPlaceMedia(place), top, element('h4', '', place.name), element('p', '', place.desc));
         const url = new URL(place.source);
         if (['https:', 'http:'].includes(url.protocol)) {
           const link = element('a', 'source-link', '참고 사이트 보기');
